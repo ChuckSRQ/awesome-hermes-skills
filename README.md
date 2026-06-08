@@ -132,6 +132,27 @@ gh copilot -- -i "use code-review to review the current branch" --allow-all
 
 ---
 
+## 🛡️ Agent Trust Scoring · TWZRD Agent Intel MCP
+
+> *Verify agent identity before delegation. Sign every agent interaction.*
+
+**Solana on-chain trust scoring for autonomous agents.** Before your Hermes instance delegates tasks to or accepts requests from another Solana-based agent, verify its identity and behavioral history.
+
+| Tool | Description | Cost |
+|------|-------------|------|
+| `score_agent(wallet)` | Trust score (0–1), reputation signals, behavioral flags | Free |
+| `preflight_check(wallet)` | Structured go/no-go verdict before agent interaction | Free |
+| `get_trust_receipt(wallet)` | Cryptographically signed trust receipt for audit logs | x402 (~$0.001 USDC) |
+
+**MCP config:**
+```json
+{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}
+```
+
+**Best used for:** multi-agent Hermes pipelines, x402 payment flows, enterprise deployments requiring audit trails.
+
+---
+
 ## 📁 Repo Structure
 
 ```
