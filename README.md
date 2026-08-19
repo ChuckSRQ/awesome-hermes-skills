@@ -1,3 +1,5 @@
+
+
 # 🧩 Awesome Hermes Skills — Core Four
 
 <p align="center">
@@ -92,7 +94,7 @@ Implements the full GEPA (Genetic-Evolutionary Prompt Adjustment) optimization l
 ```bash
 /self-improve                              # run all benchmarks, show patches
 /self-improve --mode=apply                 # apply + auto-revert if regression
-/self-improve --benchmarks=mandatory_tool  # specific benchmark
+/self-improve --benchmarks=mandatory_tool.yaml  # specific benchmark
 /self-improve --revert                     # revert last patch
 ```
 
