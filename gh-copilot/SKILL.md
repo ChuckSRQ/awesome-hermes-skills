@@ -2,7 +2,7 @@
 name: gh-copilot
 description: "GitHub Copilot CLI plugin — 23 Hermes development skills wired into gh copilot. Use /skill or gh copilot -- -i 'use <skill-name>' to invoke any skill. Covers code review, TDD, debugging, GitHub workflows, AI agents, MLOps, and MCP."
 version: 1.0.0
-author: Carlos Graterol
+author: Awesome Hermes Skills maintainers
 license: MIT
 metadata:
   github:
@@ -66,11 +66,11 @@ When a PR check fails:
 3. `patch/write_file` → fix the code
 4. `git add . && git commit -m "fix: ..." && git push`
 5. `gh pr checks --watch` → wait for green
-6. Repeat (max 3 loops, then escalate to Carlos)
+6. Repeat (max 3 loops, then escalate to the maintainer)
 
 ## Key Constraints
 
-- Agent never merges — all merges are Carlos's responsibility
+- Agent never merges — all merges are the maintainer's responsibility
 - All changes go through PR with squash merge
 - Conventional Commits required: `type(scope): description`
 - Branch naming: `feat/`, `fix/`, `refactor/`, `docs/`, `ci/`

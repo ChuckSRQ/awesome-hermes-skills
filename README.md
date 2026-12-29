@@ -1,12 +1,12 @@
-# 🧩 Awesome Hermes Skills — Core Four
+# 🧩 Awesome Hermes Skills
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hermes-Agent-v2.0-6366f1?style=for-the-badge" alt="Hermes Agent v2.0" />
-  <img src="https://img.shields.io/badge/Skills-4-8B5CF6?style=for-the-badge" alt="4 Skills" />
+  <img src="https://img.shields.io/badge/Skills-6-8B5CF6?style=for-the-badge" alt="6 Skills" />
   <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" />
 </p>
 
-Four production-ready skills for Hermes Agent — no fluff, no extras. Each one earns its place.
+Six production-ready skills for Hermes Agent — no fluff, no extras. Each one earns its place.
 
 ---
 
@@ -121,7 +121,7 @@ Invoke any skill via `/skill` or `gh copilot -- -i "use <skill>"`.
 | Rule | Detail |
 |------|--------|
 | **Branch → PR → Squash/Merge** | Feature branches use `feat/`, `fix/`, `refactor/`, `docs/`, `ci/` naming |
-| **Carlos merges** | Agent never merges — PR submitted for Carlos's review and merge |
+| **Maintainer merges** | Agent never merges — PR submitted for maintainer review and merge |
 | **Conventional Commits** | `type(scope): short description` — feat, fix, refactor, docs, test, ci, chore, perf |
 | **CI auto-fix loop** | Detect failure → read logs → patch → push → re-check → repeat (max 3 attempts, then ask) |
 
@@ -129,6 +129,22 @@ Invoke any skill via `/skill` or `gh copilot -- -i "use <skill>"`.
 gh copilot -- -i "use github-pr-workflow to open a PR for this fix" --allow-all
 gh copilot -- -i "use code-review to review the current branch" --allow-all
 ```
+
+---
+
+## 🌐 Browser Harness · `browser-harness/`
+
+> *Guardrailed Chrome DevTools Protocol control for real browser work.*
+
+An umbrella skill for browser automation, scraping, testing, article extraction, SPA inspection, and visual fallback. Includes focused references for CDP troubleshooting, long downloads, form handling, and page-specific extraction patterns. It connects to the user's existing Chrome and emphasizes pinned targets, privacy boundaries, and verified actions.
+
+---
+
+## 🛠️ Chrome DevTools · `chrome-devtools/`
+
+> *Debug live pages with focused DevTools workflows.*
+
+Guidance for accessibility audits, Core Web Vitals and LCP, JavaScript memory leaks, MCP connection troubleshooting, and vendor deep dives. Includes the supporting reference files used by those workflows.
 
 ---
 
@@ -140,9 +156,10 @@ awesome-hermes-skills/
 ├── deep-research/              # 9-lens research engine
 ├── agentic-self-improvement/   # Behavioral benchmarking + GEPA optimization
 ├── gh-copilot/                # GitHub Copilot CLI plugin (23 skills)
-├── README.md                   # This file
+├── browser-harness/            # Guardrailed Chrome/CDP automation skill
+├── chrome-devtools/            # Live-page debugging and audit workflows
 ├── LICENSE                     # MIT
-└── agents.md                   # Repo operating rules
+└── README.md                   # This file
 ```
 
 ---
@@ -158,6 +175,8 @@ cp -r awesome-hermes-skills/artifact-preview ~/.hermes/skills/
 cp -r awesome-hermes-skills/deep-research ~/.hermes/skills/
 cp -r awesome-hermes-skills/agentic-self-improvement ~/.hermes/skills/
 cp -r awesome-hermes-skills/gh-copilot ~/.hermes/skills/
+cp -r awesome-hermes-skills/browser-harness ~/.hermes/skills/
+cp -r awesome-hermes-skills/chrome-devtools ~/.hermes/skills/
 ```
 
 ---

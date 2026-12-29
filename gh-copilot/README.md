@@ -44,7 +44,7 @@ Or use the `/skill` shorthand when inside a `gh copilot` session.
 | Rule | Detail |
 |------|--------|
 | **Branch → PR → Squash/Merge** | Feature branches use `feat/`, `fix/`, `refactor/`, `docs/`, `ci/` naming |
-| **Carlos merges** | Agent never merges — PR submitted for Carlos's review and merge |
+| **Maintainer merges** | Agent never merges — PR submitted for maintainer review and merge |
 | **Conventional Commits** | `type(scope): short description` — feat, fix, refactor, docs, test, ci, chore, perf |
 | **CI auto-fix loop** | Detect failure → read logs → patch → push → re-check → repeat (max 3 attempts, then ask) |
 
